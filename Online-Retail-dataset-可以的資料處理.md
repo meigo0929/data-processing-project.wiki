@@ -5,8 +5,8 @@
   * 移除數量 (Quantity) 為負數或價格 (UnitPrice) 為負的交易。
 * 處理重複數據：
   * 檢查並移除完全相同的重複記錄。
-### 格式化日期欄位：
-* 將 InvoiceDate 轉換為標準的 datetime 格式，便於時間序列分析。
+* 格式化日期欄位：
+  * 將 InvoiceDate 轉換為標準的 datetime 格式，便於時間序列分析。
 ### 2. 資料轉換與特徵工程
 * 新增欄位：
   * `TotalPrice = Quantity * UnitPrice`：計算每筆交易的總銷售額。
